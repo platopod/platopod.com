@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of use · Plato Pod documentation</title>
+<meta name="description" content="Plato Pod documentation: demo rooms open to anyone, notebooks, running your own room, ATAK, privacy.">
+<meta property="og:title" content="Terms of use · Plato Pod documentation">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://platopod.com/img/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  .docs { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 56px; padding-top: 56px; }
+  .docnav { position: sticky; top: 96px; align-self: start; display: flex; flex-direction: column;
+            gap: 2px; font-size: var(--fs-small); }
+  .docnav b { font-weight: 600; margin: 14px 0 4px; color: var(--ink-3); }
+  .docnav b:first-child { margin-top: 0; }
+  .docnav a { color: var(--ink-2); text-decoration: none; padding: 5px 10px; border-radius: 8px; }
+  .docnav a:hover { background: var(--accent-mist); }
+  .docnav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+  .docs .read { margin: 0; padding: 0; }
+  .guide .read > h1 { margin-bottom: 8px; }
+  .guide .read > ol, .guide .read > ul { padding-left: 1.4em; }
+  .guide .read p, .guide .read li { font-size: var(--fs-body); }
+  .guide .read > p { margin-top: 18px; }
+  .guide .read > h2 { font-size: clamp(24px, 2.6vw, 30px); margin-top: 56px; }
+  .guide .read > p:has(> b:only-child) { margin-top: 32px; }
+  .scroll { overflow-x: auto; margin-top: 22px; }
+  .guide table { border-collapse: collapse; font-size: var(--fs-small); background: var(--card);
+                 border: 1px solid var(--rule); border-radius: 12px; }
+  .guide th, .guide td { padding: 10px 14px; text-align: left; vertical-align: top;
+                         border-bottom: 1px solid var(--rule); }
+  .guide th { font-weight: 600; color: var(--ink); }
+  .guide tr:last-child td { border-bottom: none; }
+  .guide figure { margin: 28px 0 0; }
+  .guide figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); }
+  .guide code { background: var(--accent-mist); padding: 1px 6px; border-radius: 6px; }
+  .pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 64px;
+           padding-top: 20px; border-top: 1px solid var(--rule); font-size: var(--fs-small); }
+  .pager a { text-decoration: none; }
+  @media (max-width: 860px) {
+    .docs { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 28px; }
+    .docnav { position: static; flex-direction: row; flex-wrap: wrap; gap: 4px; }
+    .docnav b { width: 100%; margin: 6px 0 0; }
+  }
+  @media print {
+    .mast, .foot, .docnav, .pager { display: none; }
+    .docs { display: block; padding-top: 0; }
+    .guide figure, .guide table { break-inside: avoid; }
+    .guide section + section { break-before: page; }
+  }
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="w">
+    <a class="brand" href="../index.html" aria-label="Plato Pod">Plato<span>Pod</span></a>
+    <nav>
+      <a href="../teaching.html">Teaching</a>
+      <a href="../military.html">Defence</a>
+      <a href="../technical.html">How it works</a>
+      <a href="index.html" aria-current="page">Docs</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <a class="signin" href="https://arena.platopod.com/">Sign in</a>
+    <a class="btn ink" href="../try.html">Try it now</a>
+    <a class="btn solid" href="../index.html#contact">Book a demo</a>
+  </div>
+</header>
+<main><div class="w docs">
+<nav class="docnav" aria-label="Documentation">
+<b>Get started</b>
+<a href="index.html">Start here</a>
+<b>Demo rooms</b>
+<a href="plans.html">Plans in words</a>
+<a href="python.html">First programs in Python</a>
+<a href="pid.html">PID line following</a>
+<a href="swarm.html">A swarm that searches</a>
+<a href="infiltration.html">Infiltration in plain English</a>
+<b>Teachers</b>
+<a href="own-room.html">Run your own room</a>
+<a href="camera.html">Real pods under your camera</a>
+<a href="activities.html">Set up activities</a>
+<a href="atak.html">ATAK</a>
+<b>Reference</b>
+<a href="privacy.html">Students and privacy</a>
+<a href="terms.html" aria-current="page">Terms of use</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<b>Keep</b>
+<a href="plato-pod-guide.pdf">The whole guide as a PDF</a>
+</nav>
+<article class="article guide"><div class="read">
+<h1>Terms of use</h1>
+<p>These terms cover the hosted service at arena.platopod.com while it is in its pilot. Using the service means accepting them. They are short on purpose; <a href="privacy.html">Students and privacy</a> says what is kept and for how long.</p>
+<h2>The service</h2>
+<ul><li>Plato Pod is a teaching platform: virtual arenas with robots that a class drives from a browser, in plain English or from code. During the pilot it is free, and a teacher's account is by invitation.</li><li>It is a pilot. It runs on one server, is changed often, and may be unavailable or lose a lesson in progress. Do not rely on it for an assessment that cannot be repeated, and download any marks you need to keep (the class page's CSV).</li><li>We may change or end the service. If it ends, teachers with accounts are told by email at least 30 days before, and can download their classes' marks until then.</li></ul>
+<h2>Your account</h2>
+<ul><li>A teacher's account is for one person. Keep its password, and each room's console link and PIN, to yourself: whoever holds them controls the room.</li><li>You are responsible for the rooms and classes you make, and for having your school's or university's agreement to use the service with your students.</li><li>Tell us if you think someone else has used your account, through <a href="https://platopod.com/#contact">the contact form</a>.</li></ul>
+<h2>Your students</h2>
+<ul><li>Give a student no more than the service asks for: a name, which may be a first name and an initial or a nickname. Do not enter addresses, dates of birth or other personal details.</li><li>Orders written in plain English are sent to a language model outside Australia. Tell students to keep personal details out of them, or ask for plain English to be turned off for your organisation.</li><li>A student, or a parent or guardian, may ask to see or remove what is kept about them: the class page shows it (<b>Their data</b>) and takes a student off the class; to have their records removed, ask us.</li></ul>
+<h2>What you may not do</h2>
+<ul><li>Try to reach another teacher's rooms, guess PINs or codes, or get around a limit of the service.</li><li>Load the service in a way that keeps others from using it, or use it to send anything unlawful, abusive or harmful.</li><li>Use the service to control anything that could hurt someone. It is for teaching, on virtual arenas and small desktop robots.</li></ul>
+<p>We may suspend an account that does any of these.</p>
+<h2>What is yours and what is ours</h2>
+<ul><li>What you and your students write (plans, programs, answers, marks) stays yours. We use it only to run the service for you.</li><li>The platform, its activities and its course materials stay ours. You may use the published notebooks and materials for your own teaching.</li></ul>
+<h2>No warranty</h2>
+<p>The service is provided as it is, without a promise that it is free of faults or always available. To the extent the law allows, we are not liable for loss arising from its use. Nothing here removes rights you have under the Australian Consumer Law.</p>
+<h2>Changes and contact</h2>
+<p>We may change these terms; the date below changes with them, and teachers are told by email of a change that matters. Questions go through <a href="https://platopod.com/#contact">the contact form</a>. These terms are governed by the law of the Australian Capital Territory.</p>
+<p><i>Last changed: 12 December 2026.</i></p>
+<div class="pager">
+<a href="troubleshooting.html">← Troubleshooting</a>
+<span></span>
+</div>
+</div></article>
+</div></main>
+
+<footer class="foot">
+  <div class="w">
+    <div>
+      <b>Plato Pod</b>
+      Small robots and virtual ones on one arena.<br>
+      Office 302, Building 16, UNSW Canberra at ADFA
+    </div>
+    <div>
+      <b>Pages</b>
+      <a href="../teaching.html">Teaching</a>
+      <a href="../military.html">Defence</a>
+      <a href="../technical.html">How it works</a>
+      <a href="../try.html">Try it now</a>
+      <a href="index.html">Documentation</a>
+      <a href="plato-pod-guide.pdf">The guide as a PDF</a>
+      <a href="https://arena.platopod.com/">Sign in to the online arena</a>
+    </div>
+    <div>
+      <b>Us</b>
+      <a href="../about.html">About</a>
+      <a href="../history.html">History</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>
