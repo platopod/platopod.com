@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write the route as an order</title>
+<style>
+:root { --ink: #1b1f24; --dim: #5b636d; --line: #c9ced4; --accent: #b7791f; --panel: #f6f7f8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink);
+       font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+header.top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+             color: var(--dim); font-size: 14px; border-bottom: 2px solid var(--accent);
+             padding-bottom: 8px; margin-bottom: 20px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+p.lead { color: var(--dim); margin: 0 0 16px; }
+.box { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 12px 0;
+       background: var(--panel); }
+.write { border: 1px solid var(--line); border-radius: 6px; min-height: 2.6em; margin: 6px 0 14px;
+         background: repeating-linear-gradient(#fff 0 31px, var(--line) 31px 32px); }
+.write.tall { min-height: 8em; }
+.name { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.name span { flex: 1 1 200px; border-bottom: 1px solid var(--ink); padding-top: 18px; color: var(--dim);
+             font-size: 13px; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 16px; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: var(--panel); }
+td.blank { height: 2.4em; }
+code, .say { font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-size: 14px;
+             background: var(--panel); padding: 1px 4px; border-radius: 4px; }
+.grid { width: 100%; max-width: 340px; aspect-ratio: 3 / 2; border: 2px solid var(--ink);
+        position: relative; margin: 12px 0 20px; background:
+        linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 16.66% 25%,
+        linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 16.66% 25%; }
+.grid b { position: absolute; font-size: 12px; background: #fff; padding: 0 3px; }
+.teacher { color: var(--accent); font-weight: 600; }
+@media print {
+  main { padding: 0; max-width: none; }
+  .noprint { display: none; }
+  h2 { break-after: avoid; }
+  .box, table, .grid { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="top"><span>Orders in words · Lesson 1: Orders in sequence</span><span>Worksheet · For cadets</span></header>
+<h1>Write the route as an order</h1>
+<div class="name"><span>Name</span><span>Class</span><span>Date</span></div>
+<p class="lead">An order is a list of steps in sequence. Today a pod carries out your steps
+exactly as you wrote them: what you wrote, not what you meant.</p>
+
+<h2>1. The task</h2>
+<p>Your pod must visit three places <b>in order</b> and then stop:</p>
+<ol><li>the bottom left corner,</li><li>the top right corner,</li><li>the centre.</li></ol>
+<div class="grid" aria-label="The arena from above">
+<b style="left:2px;top:2px">top left</b><b style="right:2px;top:2px">top right</b>
+<b style="left:2px;bottom:2px">bottom left</b><b style="right:2px;bottom:2px">bottom right</b>
+<b style="left:43%;top:44%">centre</b></div>
+
+<h2>2. Draw it first</h2>
+<p>On the arena above, draw the route your pod will take. Number each place in the order it visits them.</p>
+
+<h2>3. Write the steps</h2>
+<p>Write one step a line. Use only the places and moves in the box.</p>
+<div class="box"><b>Places a plan can name:</b> the corners (top left, top right, bottom left,
+bottom right), the centre, the middle of each side (top, bottom, left, right).
+<b>Moves:</b> go to a place, patrol places in turn, circle, follow another pod, keep away from
+one, wait, stop. <b>Speed:</b> slow, normal or fast.</div>
+<table><tr><th style="width:3em">Step</th><th>What the pod does</th></tr>
+<tr><td>1</td><td class="blank"></td></tr><tr><td>2</td><td class="blank"></td></tr>
+<tr><td>3</td><td class="blank"></td></tr><tr><td>4</td><td class="blank"></td></tr></table>
+
+<h2>4. Make the plan and read it back</h2>
+<p>Sign in to your class page, join the lesson, and open your pod's screen. Type your steps as
+sentences in the box and click <b>Make a plan</b>. The plan comes back as numbered steps: a
+back-brief of your order.</p>
+<p><b>Is the plan read back the same as your order?</b> If not, what is different?</p>
+<div class="write tall"></div>
+<p>Wait for your instructor to start the run, then watch your pod.</p>
+
+<h2>5. Swap two steps</h2>
+<p>Swap steps 1 and 2 in your order and make the plan again. Before you run it, predict: where
+does the pod go now?</p>
+<div class="write"></div>
+<p>Run it. What changed, and why? Write your answer on your class page too: your instructor reads it there.</p>
+<div class="write tall"></div>
+
+<h2>6. Check yourself</h2>
+<ul><li>Did each step say exactly one thing to do?</li>
+<li>Would someone else's pod do the same with your order?</li>
+<li>What happens if a step is missing?</li></ul>
+
+<p class="noprint" style="color:var(--dim);font-size:13px;margin-top:32px">Print this page from your browser: it fits on A4.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The team&#x27;s plan</title>
+<style>
+:root { --ink: #1b1f24; --dim: #5b636d; --line: #c9ced4; --accent: #b7791f; --panel: #f6f7f8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink);
+       font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+header.top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+             color: var(--dim); font-size: 14px; border-bottom: 2px solid var(--accent);
+             padding-bottom: 8px; margin-bottom: 20px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+p.lead { color: var(--dim); margin: 0 0 16px; }
+.box { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 12px 0;
+       background: var(--panel); }
+.write { border: 1px solid var(--line); border-radius: 6px; min-height: 2.6em; margin: 6px 0 14px;
+         background: repeating-linear-gradient(#fff 0 31px, var(--line) 31px 32px); }
+.write.tall { min-height: 8em; }
+.name { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.name span { flex: 1 1 200px; border-bottom: 1px solid var(--ink); padding-top: 18px; color: var(--dim);
+             font-size: 13px; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 16px; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: var(--panel); }
+td.blank { height: 2.4em; }
+code, .say { font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-size: 14px;
+             background: var(--panel); padding: 1px 4px; border-radius: 4px; }
+.grid { width: 100%; max-width: 340px; aspect-ratio: 3 / 2; border: 2px solid var(--ink);
+        position: relative; margin: 12px 0 20px; background:
+        linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 16.66% 25%,
+        linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 16.66% 25%; }
+.grid b { position: absolute; font-size: 12px; background: #fff; padding: 0 3px; }
+.teacher { color: var(--accent); font-weight: 600; }
+@media print {
+  main { padding: 0; max-width: none; }
+  .noprint { display: none; }
+  h2 { break-after: avoid; }
+  .box, table, .grid { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="top"><span>Orders in words · Lesson 4: Plan against plan</span><span>Worksheet · For cadets</span></header>
+<h1>The team&#x27;s plan</h1>
+<div class="name"><span>Name</span><span>Class</span><span>Date</span></div>
+<p class="lead">Everything together: steps in sequence, a repeat and a rule, in one team's plan
+against another's. One team places sensors and patrols; the other tries to get its pods to the
+objective unseen. Then you swap.</p>
+
+<h2>1. Your team</h2>
+<table><tr><th>Team</th><th>Members</th></tr><tr><td class="blank" style="width:6em"></td><td class="blank"></td></tr></table>
+
+<h2>2. When you watch</h2>
+<p>You place up to three sensors, then give your patrol pod its orders. Mark where your sensors go:</p>
+<div class="grid" aria-label="The arena from above"><b style="left:2px;top:44%">start</b><b style="right:2px;top:44%">objective</b></div>
+<p>Your patrol's orders. Use a <b>repeat</b> (a patrol that goes on) and a <b>rule</b> (what it does when a pod is spotted):</p>
+<div class="write tall"></div>
+
+<h2>3. When you infiltrate</h2>
+<p>Your pods start on the left and must reach the objective on the right without being seen.
+Plan a route for each pod: steps in sequence. Where are the sensors likely to be?</p>
+<table><tr><th style="width:5em">Pod</th><th>Its orders</th></tr>
+<tr><td>1</td><td class="blank"></td></tr><tr><td>2</td><td class="blank"></td></tr>
+<tr><td>3</td><td class="blank"></td></tr></table>
+<p>Type the orders and click <b>Read my orders</b>. Check the read-back says what you meant before
+the instructor starts the round.</p>
+
+<h2>4. After the match</h2>
+<p>Which of your orders used:</p>
+<table><tr><th>A sequence (steps in order)</th><th>A repeat</th><th>A rule (when… then…)</th></tr>
+<tr><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></table>
+<p>What would you change for the next match, and why?</p>
+<div class="write tall"></div>
+
+<p class="noprint" style="color:var(--dim);font-size:13px;margin-top:32px">Print this page from your browser: it fits on A4.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teach a first Python lesson · Plato Pod documentation</title>
+<meta name="description" content="Plato Pod documentation: demo rooms open to anyone, notebooks, running your own room, ATAK, privacy.">
+<meta property="og:title" content="Teach a first Python lesson · Plato Pod documentation">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://platopod.com/img/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  .docs { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 56px; padding-top: 56px; }
+  .docnav { position: sticky; top: 96px; align-self: start; display: flex; flex-direction: column;
+            gap: 2px; font-size: var(--fs-small); }
+  .docnav b { font-weight: 600; margin: 14px 0 4px; color: var(--ink-3); }
+  .docnav b:first-child { margin-top: 0; }
+  .docnav a { color: var(--ink-2); text-decoration: none; padding: 5px 10px; border-radius: 8px; }
+  .docnav a:hover { background: var(--accent-mist); }
+  .docnav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+  .docs .read { margin: 0; padding: 0; }
+  .guide .read > h1 { margin-bottom: 8px; }
+  .guide .read > ol, .guide .read > ul { padding-left: 1.4em; }
+  .guide .read p, .guide .read li { font-size: var(--fs-body); }
+  .guide .read > p { margin-top: 18px; }
+  .guide .read > h2 { font-size: clamp(24px, 2.6vw, 30px); margin-top: 56px; }
+  .guide .read > p:has(> b:only-child) { margin-top: 32px; }
+  .scroll { overflow-x: auto; margin-top: 22px; }
+  .guide table { border-collapse: collapse; font-size: var(--fs-small); background: var(--card);
+                 border: 1px solid var(--rule); border-radius: 12px; }
+  .guide th, .guide td { padding: 10px 14px; text-align: left; vertical-align: top;
+                         border-bottom: 1px solid var(--rule); }
+  .guide th { font-weight: 600; color: var(--ink); }
+  .guide tr:last-child td { border-bottom: none; }
+  .guide figure { margin: 28px 0 0; }
+  .guide figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); }
+  .guide code { background: var(--accent-mist); padding: 1px 6px; border-radius: 6px; }
+  .pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 64px;
+           padding-top: 20px; border-top: 1px solid var(--rule); font-size: var(--fs-small); }
+  .pager a { text-decoration: none; }
+  @media (max-width: 860px) {
+    .docs { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 28px; }
+    .docnav { position: static; flex-direction: row; flex-wrap: wrap; gap: 4px; }
+    .docnav b { width: 100%; margin: 6px 0 0; }
+  }
+  @media print {
+    .mast, .foot, .docnav, .pager { display: none; }
+    .docs { display: block; padding-top: 0; }
+    .guide figure, .guide table { break-inside: avoid; }
+    .guide section + section { break-before: page; }
+  }
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="w">
+    <a class="brand" href="../index.html" aria-label="Plato Pod">Plato<span>Pod</span></a>
+    <nav>
+      <a href="../teaching.html">Teaching</a>
+      <a href="../military.html">Defence</a>
+      <a href="../technical.html">How it works</a>
+      <a href="index.html" aria-current="page">Docs</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <a class="signin" href="https://arena.platopod.com/">Sign in</a>
+    <a class="btn ink" href="../try.html">Try it now</a>
+    <a class="btn solid" href="../index.html#contact">Book a demo</a>
+  </div>
+</header>
+<main><div class="w docs">
+<nav class="docnav" aria-label="Documentation">
+<b>Get started</b>
+<a href="index.html">Start here</a>
+<b>Demo rooms</b>
+<a href="plans.html">Plans in words</a>
+<a href="python.html">First programs in Python</a>
+<a href="pid.html">PID line following</a>
+<a href="swarm.html">A swarm that searches</a>
+<a href="infiltration.html">Infiltration in plain English</a>
+<b>Teachers</b>
+<a href="own-room.html">Run your own room</a>
+<a href="camera.html">Real pods under your camera</a>
+<a href="activities.html">Set up activities</a>
+<a href="atak.html">ATAK</a>
+<b>Teach a class</b>
+<a href="teach-python.html" aria-current="page">Teach a first Python lesson</a>
+<a href="teach-orders.html">Teach orders in words</a>
+<b>Reference</b>
+<a href="privacy.html">Students and privacy</a>
+<a href="terms.html">Terms of use</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<b>Keep</b>
+<a href="plato-pod-guide.pdf">The whole guide as a PDF</a>
+</nav>
+<article class="article guide"><div class="read">
+<h1>Teach a first Python lesson</h1>
+<p>One lesson of about 50 minutes with the <a href="python.html">First programs in Python</a> notebook, for a class that has met Python's basics. Each student drives a pod of their own from their own laptop.</p>
+<h2>What students need first</h2>
+<ul><li>Variables, calling a function, and a <code>for</code> loop. They will read <code>while</code> loops and short functions, and write one function of their own at the end.</li><li>Nothing about robots, and no install: the notebook runs in Google Colab, or in Jupyter or VS Code with Python 3.11 or later.</li></ul>
+<h2>At a glance</h2>
+<div class="scroll"><table><thead><tr><th>Time</th><th>What happens</th></tr></thead><tbody><tr><td>5 min</td><td>Everyone opens the notebook, types their name and the room code, and joins. Each sees their pod in 3D.</td></tr><tr><td>10 min</td><td>Sections 1 and 2: drive straight and measure how far; a quarter turn by time.</td></tr><tr><td>10 min</td><td>Section 3: a square by time. It does not close. Collect each student's miss on the board.</td></tr><tr><td>10 min</td><td>Section 4: the same square by feedback on the pose. Collect the misses again and compare.</td></tr><tr><td>10 min</td><td>Section 5, your turn: a polygon, a spiral, a star, or back to the start.</td></tr><tr><td>5 min</td><td>Discussion: why did the timed square drift, and what did feedback change?</td></tr></tbody></table></div>
+<h2>Before the lesson</h2>
+<ol><li>Make a room of your own: <a href="own-room.html">Run your own room</a>. The demo room takes six people at once; your room takes five students in each arena, so choose one arena for every five students.</li><li>Note the room's six-letter code. In the notebook's second code cell students replace the code after <code>ROOM_CODE =</code> with yours, and put their own name in <code>MY_NAME</code>.</li><li>Give students the notebook: the link on the <a href="python.html">First programs</a> page, or the file.</li><li>Run the notebook once yourself from the classroom's network. If it cannot reach the server or cannot install <code>websockets</code>, use Google Colab.</li><li>Optional: open the room's <b>3D</b> link on the big screen, one tab for each arena. The class sees every pod move.</li></ol>
+<h2>Running it</h2>
+<ul><li>A name is a pod: the same name gets the same pod back, tomorrow too. Two students with the same name share one pod and fight over it, and that includes two who both left <code>your name here</code>. Ask for first name and family initial.</li><li>Students run the cells in order, one at a time. A cell that stops with an error is run again; if that fails, <b>Restart</b> the kernel and run from the top. The name gets the same pod back.</li><li>Before the quarter turn, a cell chooses which way to turn so that the square fits on the table (<code>choose_turn()</code>). It must have run before the later cells, or they stop with a <code>NameError</code> about <code>LEFT</code>.</li><li>When a student finishes, the last cell (<code>arena.close()</code>) gives the pod back. A pod nobody has used for 20 minutes leaves by itself.</li></ul>
+<h2>What to look for</h2>
+<ul><li><b>"forward gave up" or "turn_to gave up":</b> another pod or a wall is in the way. The student runs the cell again; the pods start 35 cm apart and the squares are 30 cm, so neighbours sometimes meet.</li><li><b>Different distances for the same command</b> in section 1: this is the lesson. Commands cross the internet and arrive unevenly; ask why 3 s at 0.1 m/s was not 30 cm.</li><li><b>The timed square misses by a different amount every run.</b> Ask students to run it three times before they explain it.</li><li><b>Students who "fix" the timed square by tuning the numbers:</b> let them, then ask them to run it again. A tuned clock still drifts.</li></ul>
+<h2>What the numbers should be</h2>
+<p>Measured on the server from Australia on 2026-11-22: the timed square missed its start by 21 to 27 cm, the feedback square by 0.6 to 1.4 cm.</p>
+<p>These depend on the connection. Over a slow link (half a second to the server and back, measured through a distant VPN on 2026-12-13) it was the other way round: 3.8 cm by time and 10.9 cm by feedback, because the feedback loop itself acts on a late pose. If your class sees that, the connection is the cause, and it is worth saying so: feedback needs fresh measurements. The <a href="pid.html">line-following notebook</a> prints the delay as its first step.</p>
+<h2>Discussion</h2>
+<ul><li>A program that trusts the clock assumes every command arrives on time and the pod answers at once. Neither is true of anything real.</li><li>Feedback replaces "drive for 3 s" with "drive until you are there". What does the program need to know for that, and how old is what it knows?</li><li>Where else does a program act on a measurement: a thermostat, cruise control, a lift?</li></ul>
+<div class="pager">
+<a href="terms.html">← Terms of use</a>
+<a href="teach-orders.html">Teach orders in words →</a>
+</div>
+</div></article>
+</div></main>
+
+<footer class="foot">
+  <div class="w">
+    <div>
+      <b>Plato Pod</b>
+      Small robots and virtual ones on one arena.<br>
+      Office 302, Building 16, UNSW Canberra at ADFA
+    </div>
+    <div>
+      <b>Pages</b>
+      <a href="../teaching.html">Teaching</a>
+      <a href="../military.html">Defence</a>
+      <a href="../technical.html">How it works</a>
+      <a href="../try.html">Try it now</a>
+      <a href="index.html">Documentation</a>
+      <a href="plato-pod-guide.pdf">The guide as a PDF</a>
+      <a href="https://arena.platopod.com/">Sign in to the online arena</a>
+    </div>
+    <div>
+      <b>Us</b>
+      <a href="../about.html">About</a>
+      <a href="../history.html">History</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

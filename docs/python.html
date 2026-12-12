@@ -89,6 +89,9 @@
 <a href="camera.html">Real pods under your camera</a>
 <a href="activities.html">Set up activities</a>
 <a href="atak.html">ATAK</a>
+<b>Teach a class</b>
+<a href="teach-python.html">Teach a first Python lesson</a>
+<a href="teach-orders.html">Teach orders in words</a>
 <b>Reference</b>
 <a href="privacy.html">Students and privacy</a>
 <a href="terms.html">Terms of use</a>
@@ -104,6 +107,9 @@
 <ol><li>Drive straight for 3 s at 0.1 m/s and measure how far the pod went.</li><li>Turn a quarter turn by time: 0.8 rad/s for (π/2)/0.8 s.</li><li>A square by time: four sides, four turns. It does not close.</li><li>The same square by feedback: turn until the heading is right, drive until the distance is right.</li><li>Your turn: any polygon, a spiral, a star, and back to where you started.</li></ol>
 <div class="scroll"><table><thead><tr><th>Square</th><th>Missed its start by (three runs on the server, 2026-11-22)</th></tr></thead><tbody><tr><td>By time</td><td>21 to 27 cm, heading off by 13° to 58°</td></tr><tr><td>By feedback on the pose</td><td>0.6 to 1.4 cm</td></tr></tbody></table></div>
 <p>The point for students: commands arrive late and unevenly and the pod speeds up and slows down, so a program that trusts the clock drifts, and one that looks at where the pod is does not.</p>
+<h2>With a class</h2>
+<p>The demo room takes six people at once. For a class, make a room of your own with one arena for every five students, and have students put its code in the notebook in place of <code>TLQGNR</code>: see <a href="teach-python.html">Teach a first Python lesson</a>, which has the lesson's timings and what to look for.</p>
+<p>The two squares' figures depend on the connection: on a slow one (half a second to the server and back) the feedback square can miss by more than the timed one, because it acts on a late pose.</p>
 <h2>Run it, start to end</h2>
 <p>You need a laptop with a browser and a steady connection: classroom or home Wi-Fi rather than a phone hotspot.</p>
 <ol><li>Download the notebook, <a href="https://arena.platopod.com/sdk/notebooks/first-programs.ipynb">first-programs.ipynb</a>.</li><li>Open it in one of these:<ul><li><b>Google Colab</b>, nothing to install: go to <a href="https://colab.research.google.com">colab.research.google.com</a>, then <b>File</b>, <b>Upload notebook</b>, and choose the file.</li><li><b>Jupyter</b> on your laptop, with Python 3.11 or later: in a terminal, in the folder you downloaded it to, run <code>python3 -m pip install notebook</code> once, then <code>jupyter notebook first-programs.ipynb</code>.</li><li><b>VS Code</b>: open the file, accept the Python and Jupyter extensions it offers, and pick a Python 3.11 or later kernel at the top right.</li></ul></li><li>In the second code cell, change <code>MY_NAME = "your name here"</code> to your name. The room's code is already there.</li><li>Run the first code cell. It prints <code>ready</code>: it has fetched the Plato Pod client from the server.</li><li>Run the second. It prints <code>You are pod</code> and a number, and a <b>Watch it</b> link. Open the link in a tab beside the notebook to see your pod in 3D.</li><li>Run the rest one cell at a time, from the top, reading each section before you run it.</li><li>When you are done, run the last cell, <code>arena.close()</code>. It gives your pod back to the room.</li></ol>
